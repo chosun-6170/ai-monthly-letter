@@ -1,5 +1,5 @@
 {
-  "currentIssue": "2026-11",
+  "currentIssue": "2026-12",
   "issues": [
     {
       "id": "2026-07",
@@ -96,10 +96,18 @@
       "year": 2026,
       "month": 12,
       "volume": "통권 제6호",
-      "status": "planned",
+      "status": "published",
       "label": "2026년 12월호",
-      "title": "12월호 준비 중",
-      "path": "issues/2026-12/"
+      "title": "학기 말, AI로 만드는 학생별 리포트와 나의 자기소개서 📁",
+      "path": "issues/2026-12/",
+      "printGuides": {
+        "faculty": [
+          "thumbnail"
+        ],
+        "student": [
+          "handwriting"
+        ]
+      }
     }
   ]
 }
